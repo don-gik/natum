@@ -1,0 +1,14 @@
+[package]
+name = "bitnum_core"
+edition.workspace = true
+version.workspace = true
+description = "A core library for bitnum, a const evaluation crate."
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+
+[dependencies]
+
+[features]
+default = []
+max-4096 = []

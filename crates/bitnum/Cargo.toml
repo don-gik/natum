@@ -1,0 +1,15 @@
+[package]
+name = "bitnum"
+edition.workspace = true
+version.workspace = true
+description = "bitnum, a const evaluation crate."
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+
+[dependencies]
+bitnum_core.workspace = true
+
+[features]
+default = []
+max-4096 = ["bitnum_core/max-4096"]
